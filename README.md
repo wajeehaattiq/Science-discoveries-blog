@@ -1,3 +1,4 @@
+# Science & Its Discoveries Blog
 
 ## Tech Used
 - HTML
