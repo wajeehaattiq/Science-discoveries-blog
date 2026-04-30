@@ -63,16 +63,6 @@ science topics.
 
 ---
 
-## Website Structure
-science-discoveries-blog/
-├── index.html          # Home page
-├── about.html          # About me page
-├── discoveries.html    # Science discoveries
-├── videos.html         # Discovery videos
-├── contact.html        # Contact page
-├── earth.jpg           # Background image
-├── DNA.jpg             # Human genome image
-└── DNA2.jpg            # DNA structure image
 ---
 
 ## Navigation Menu
