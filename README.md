@@ -6,9 +6,6 @@
 - Stylus
 
 
-
-# Science & Its Discoveries Blog
-
 ## Overview
 A multi-page responsive science blog website built as 
 a 1st semester ICT project. The blog covers fascinating 
